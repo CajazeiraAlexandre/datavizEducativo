@@ -1,12 +1,12 @@
-# Data storytelling: modelo de entrega
+# Narrativa guiada por dados (data storytelling): modelo de entrega
 
-Modelo para a entrega final do trabalho **História com dados** (Tópicos Especiais I, IFPI, Campus São Raimundo Nonato, 2026.2). A entrega é um repositório público com três peças: a página que conta a história, o notebook que refaz os números e a metodologia.
+Modelo para a entrega final do trabalho **Narrativa guiada por dados** (Tópicos Especiais I, IFPI, Campus São Raimundo Nonato, 2026.2). A entrega é um repositório público com três peças: a página com a narrativa, o notebook que refaz os números e a metodologia.
 
 ## O que tem aqui
 
 ```
 datavizEducativo/
-├── index.html          a página que conta a história (em branco, para preencher)
+├── index.html          a página com a narrativa (em branco, para preencher)
 ├── analise.ipynb       o notebook que refaz os números (em branco, com as seções das etapas)
 ├── metodologia.md      fontes, checagem, decisões, uso de IA (em branco)
 ├── dados/              os CSVs dos seus gráficos e, se forem pequenas, as bases
@@ -24,12 +24,12 @@ Os arquivos da raiz são os seus: troque o que está em maiúsculas e os textos 
 **1. Pelo passo a passo da Etapa 5**, criando o seu repositório do zero e copiando a página e a metodologia de lá:
 https://cajazeiraalexandre.github.io/ifpi-2026-2/visualizacao-de-dados/etapa-5-trabalho-final.html
 
-**2. Copiando este modelo pelo navegador:** no alto desta página, clique em **Use this template → Create a new repository**, dê um nome (por exemplo, `historia-com-dados`) e deixe como **Public**. Se o botão não aparecer, use **Code → Download ZIP**, descompacte e envie os arquivos a um repositório seu em **Add file → Upload files**.
+**2. Copiando este modelo pelo navegador:** no alto desta página, clique em **Use this template → Create a new repository**, dê um nome (por exemplo, `narrativa-com-dados`) e deixe como **Public**. Se o botão não aparecer, use **Code → Download ZIP**, descompacte e envie os arquivos a um repositório seu em **Add file → Upload files**.
 
 **3. Clonando com o git**, para quem já usa:
 
 ```
-git clone https://github.com/CajazeiraAlexandre/datavizEducativo.git historia-com-dados
+git clone https://github.com/CajazeiraAlexandre/datavizEducativo.git narrativa-com-dados
 ```
 
 Depois crie um repositório seu no GitHub e troque o endereço de destino (`git remote set-url origin ENDEREÇO-DO-SEU-REPOSITÓRIO`) antes do primeiro `git push`.
@@ -63,7 +63,7 @@ Para ver um trabalho completo, abra `exemplo/index.html` com dois cliques (preci
 
 ## Sobre o exemplo
 
-A página do exemplo (`exemplo/index.html`) é uma história interativa em cartões, feita com JavaScript e a biblioteca D3: mostra onde um trabalho pode chegar, mas **não é para editar nem para copiar**. A sua página parte do `index.html` da raiz, em HTML simples, com os gráficos do Flourish incorporados ou em imagem. O que vale conferir no exemplo é o conteúdo: o título que diz o achado em cada cartão, a ordem dos quadros, o "Como ler", as fontes com data e, em "Notas e fontes", o método e o uso de IA.
+A página do exemplo (`exemplo/index.html`) é uma narrativa interativa em cartões, feita com JavaScript e a biblioteca D3: mostra onde um trabalho pode chegar, mas **não é para editar nem para copiar**. A sua página parte do `index.html` da raiz, em HTML simples, com os gráficos do Flourish incorporados ou em imagem. O que vale conferir no exemplo é o conteúdo: o título que diz o achado em cada cartão, a ordem dos quadros, o "Como ler", as fontes com data e, em "Notas e fontes", o método e o uso de IA.
 
 O notebook e a metodologia do exemplo seguem o mesmo formato dos seus: `exemplo/analise.ipynb` refaz os números principais da página, com um rascunho de cada gráfico e a tabela de cada quadro em `exemplo/dados/`. Dados: MCTI, CAPES, CNPq, Portal da Transparência (CGU) e IBGE, nas datas indicadas em `exemplo/metodologia.md`.
 

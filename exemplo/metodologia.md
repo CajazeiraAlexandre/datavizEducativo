@@ -56,4 +56,4 @@ Quem refizer a correção pela inflação com um IPCA mais recente vai encontrar
 
 ## Uso de IA
 
-O Claude (Claude Code, Anthropic) foi usado para levantar as fontes, escrever o código de preparo dos dados e redigir versões dos textos, sob revisão do autor. A pergunta, os recortes, as decisões de método, o roteiro e a verificação dos números são do autor. A responsabilidade pelo conteúdo é do autor.
+O Claude (Claude Code, Anthropic) foi usado para levantar as fontes, escrever o código de preparo dos dados e redigir versões dos textos, sob revisão do autor. A pergunta, os recortes, as decisões de método, o roteiro e a verificação dos números são do autor. A responsabilidade pelo conteúdo é do autor; a IA não é autora.

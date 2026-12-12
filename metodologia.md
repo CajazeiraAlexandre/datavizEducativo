@@ -1,6 +1,6 @@
 # Metodologia
 
-**Trabalho:** (título da história)
+**Trabalho:** (título da narrativa)
 **Autor(a):** (seu nome) · Tópicos Especiais I, IFPI/SRN, 2026.2
 **Página:** (endereço da página publicada)
 
@@ -37,4 +37,4 @@
 2. Abra `analise.ipynb` no Colab e execute tudo.
 
 ## Uso de IA
-(ferramenta e para que usou; ou "não usei". A responsabilidade pelo conteúdo é minha.)
+(Diga primeiro o que é seu: a pergunta, os recortes, as decisões e a conferência dos números. Depois, que ferramenta de IA usou, para quê, e como conferiu o que ela produziu. Se não usou nenhuma, declare isso. A responsabilidade pelo conteúdo é do autor; a IA não é autora.)
